@@ -623,6 +623,7 @@ _Component properties asynchronously fetched over the network_
 _Scaffold / starter kit / Yeoman generator / stack ensemble / seed_
 
 - [![](https://img.shields.io/github/stars/YogliB/svelte-component-template?label=⭐&logo=_&style=social)](https://github.com/YogliB/svelte-component-template) [YogliB/svelte-component-template](https://github.com/YogliB/svelte-component-template) — A base for building shareable components.
+- [![](https://img.shields.io/github/stars/itswadesh/svelte-commerce?label=⭐&logo=_&style=social)](https://github.com/itswadesh/svelte-commerce) [itswadesh/svelte-commerce](https://github.com/itswadesh/svelte-commerce) — Open-source headless SvelteKit ecommerce storefront with connectors for many commerce backends.
 
 
 ### Miscellaneous
