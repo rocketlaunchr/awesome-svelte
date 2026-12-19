@@ -304,6 +304,7 @@ _Sketch input using Canvas or SVG_
 - [![](https://img.shields.io/github/stars/scottbedard/svelte-heatmap?label=⭐&logo=_&style=social)](https://github.com/scottbedard/svelte-heatmap) [scottbedard/svelte-heatmap](https://github.com/scottbedard/svelte-heatmap) — GitHub's contribution graph.
 - [![](https://img.shields.io/github/stars/beyonk-adventures/gdpr-cookie-consent-banner?label=⭐&logo=_&style=social)](https://github.com/beyonk-adventures/gdpr-cookie-consent-banner) [beyonk-adventures/gdpr-cookie-consent-banner](https://github.com/beyonk-adventures/gdpr-cookie-consent-banner) — A GDPR compliant cookie consent banner.
 - [![](https://img.shields.io/github/stars/beyonk-adventures/svelte-google-analytics?label=⭐&logo=_&style=social)](https://github.com/beyonk-adventures/svelte-google-analytics) [beyonk-adventures/svelte-google-analytics](https://github.com/beyonk-adventures/svelte-google-analytics) — Svelte Google Analytics.
+- [![](https://img.shields.io/github/stars/qrdxinc/qrdx?label=⭐&logo=_&style=social)](https://github.com/qrdxinc/qrdx) [qrdxinc/qrdx](https://github.com/qrdxinc/qrdx) — Styled QR codes in Svelte and SvelteKit with the qrdx/svelte action, which follows your state and renders on the server.
 
 
 ### Form Components
