@@ -484,6 +484,8 @@ _Set of components + responsive layout system_
 
 ### Component Collections
 
+- [![](https://img.shields.io/github/stars/huntabyte/shadcn-svelte?label=⭐&logo=_&style=social)](https://github.com/huntabyte/shadcn-svelte) [huntabyte/shadcn-svelte](https://github.com/huntabyte/shadcn-svelte) — shadcn/ui, but for Svelte.
+
 
 
 ## UI Utilities
